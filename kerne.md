@@ -1,0 +1,1 @@
+Hvis Dolibarr allerede kan bære den kæde, skal smarpick kun være det domænelag, der binder det sammen.
